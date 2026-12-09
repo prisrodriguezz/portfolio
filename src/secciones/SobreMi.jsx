@@ -1,7 +1,7 @@
 import "../estilos/sobreMi.css";
 import AnimatedSection from "../componentes/AnimatedSection";
 
-import { FaCode, FaBug } from "react-icons/fa6";
+import { FaDiagramProject, FaCode, FaBug } from "react-icons/fa6";
 
 function SobreMi() {
   return (
@@ -11,21 +11,34 @@ function SobreMi() {
 
         <p>
           Soy estudiante avanzada de la{" "}
-          <strong> Licenciatura en Sistemas de la Información</strong> y
-          <strong> Analista Programadora Universitaria</strong>, con interés en
-          el desarrollo de software y el aseguramiento de la calidad.
+          <strong> Licenciatura en Sistemas de la Información </strong>
+          en la Universidad Nacional del Nordeste (UNNE), con formación como
+          <strong> Analista Programadora Universitaria</strong>.
         </p>
 
         <p>
-          Disfruto analizar problemas, aprender nuevas tecnologías y participar
-          en el diseño de soluciones que combinen funcionalidad, organización y
-          una buena experiencia para el usuario.
+          Mi formación académica abarca distintas áreas de la informática, entre
+          ellas ingeniería de software, análisis y diseño de sistemas,
+          programación, bases de datos, redes de computadoras y sistemas
+          operativos. A través de proyectos académicos pude aplicar estos
+          conocimientos en el diseño y desarrollo de soluciones tecnológicas.
+          Además, complementé mi formación con capacitaciones en testing de
+          software, metodologías ágiles y accesibilidad web.
+        </p>
+
+        <p>
+          Me interesa comprender los problemas, analizar distintas alternativas
+          y participar en la creación de soluciones tecnológicas funcionales y
+          centradas en el usuario. Disfruto aprender nuevas herramientas,
+          trabajar en equipo y enfrentar desafíos que me permitan seguir
+          ampliando mis conocimientos.
         </p>
 
         <p>
           Actualmente me encuentro en la búsqueda de mi primera experiencia
-          profesional, donde pueda continuar aprendiendo, aportar mis
-          conocimientos y seguir creciendo dentro del área de tecnología.
+          profesional, donde pueda aportar lo aprendido durante mi formación,
+          involucrarme en proyectos reales y continuar creciendo
+          profesionalmente.
         </p>
       </section>
 
@@ -35,49 +48,39 @@ function SobreMi() {
         <div className="columnas">
           <article>
             <h3>
-              <FaCode /> Desarrollo de Software
+              <FaDiagramProject /> Análisis y Diseño de Sistemas
             </h3>
             <p>
-              Me interesa participar en el desarrollo de aplicaciones web y de
-              escritorio, colaborando desde el análisis de requerimientos hasta
-              la implementación de soluciones. Disfruto modelar sistemas,
-              escribir código mantenible y aprender nuevas tecnologías.
+              Análisis de requerimientos, modelado de procesos y diseño de
+              soluciones informáticas para comprender y resolver necesidades
+              concretas.
             </p>
           </article>
 
           <article>
             <h3>
-              <FaBug /> Testing y Calidad
+              <FaCode /> Desarrollo de Software
             </h3>
             <p>
-              Considero que la calidad forma parte del desarrollo desde sus
-              primeras etapas. Me interesa comprender el funcionamiento de las
-              aplicaciones, diseñar casos de prueba e identificar oportunidades
-              de mejora para construir software más confiable.
+              Creación de aplicaciones web y APIs, integración de servicios y
+              conexión con bases de datos para construir soluciones funcionales.
+            </p>
+          </article>
+
+          <article>
+            <h3>
+              <FaBug /> Testing y Calidad de Software
+            </h3>
+            <p>
+              Diseño y ejecución de pruebas funcionales, identificación de
+              defectos y aplicación de criterios de calidad y accesibilidad para
+              mejorar la confiabilidad y la experiencia de uso.
             </p>
           </article>
         </div>
       </section>
 
       <section className="complementario">
-        <h2>✨ Más allá del código</h2>
-
-        <p>
-          Creo que desarrollar software también implica creatividad,
-          organización y curiosidad por aprender constantemente. Fuera de la
-          universidad disfruto dedicar tiempo a mi emprendimiento de confección,
-          un proyecto que nació como un hobby y terminó enseñándome mucho sobre
-          planificación, comunicación, resolución de problemas y mejora
-          continua.
-        </p>
-
-        <p>
-          Aunque son ámbitos diferentes, descubrí que mi emprendimiento y la
-          tecnología tienen mucho en común: ambos me desafían a aprender
-          constantemente, comprender las necesidades de las personas y crear
-          soluciones que aporten valor.
-        </p>
-
         <p className="destacado">
           Disfruto aprender, crear y transformar ideas en soluciones.
         </p>

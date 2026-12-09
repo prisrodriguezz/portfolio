@@ -75,11 +75,13 @@ function Curriculum() {
                   <FaDesktop className="icono-categoria" /> Frontend
                 </h3>
                 <div className="tech-chips">
-                  <span className="tech-chip">HTML5</span>
-                  <span className="tech-chip">CSS3</span>
+                  <span className="tech-chip">HTML</span>
+                  <span className="tech-chip">CSS</span>
                   <span className="tech-chip">JavaScript</span>
                   <span className="tech-chip">TypeScript</span>
                   <span className="tech-chip">React</span>
+                  <span className="tech-chip">Next.js</span>
+                  <span className="tech-chip">Tailwind CSS</span>
                 </div>
               </div>
 
@@ -94,6 +96,7 @@ function Curriculum() {
                   <span className="tech-chip">API REST</span>
                   <span className="tech-chip">SQL Server</span>
                   <span className="tech-chip">MySQL</span>
+                  <span className="tech-chip">PostgreSQL</span>
                 </div>
               </div>
 
@@ -104,7 +107,7 @@ function Curriculum() {
                 <div className="tech-chips">
                   <span className="tech-chip">Testing Manual</span>
                   <span className="tech-chip">Testing Funcional</span>
-                  <span className="tech-chip">Diseño de Casos de Prueba</span>
+                  <span className="tech-chip">Casos de Prueba</span>
                   <span className="tech-chip">Reporte de bugs</span>
                   <span className="tech-chip">Cypress</span>
                   <span className="tech-chip">Postman</span>

@@ -6,7 +6,7 @@ const codigoInicio = [
 
   { text: "  enfoque", className: "property" },
   { text: ": ", className: "operator" },
-  { text: '"Desarrollo Web + Testing QA"', className: "string" },
+  { text: '"Análisis y Diseño de Sistemas | Desarrollo Web | Testing QA"', className: "string" },
   { text: ",\n\n", className: "operator" },
 
   { text: "  objetivo", className: "property" },

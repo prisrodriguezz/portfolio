@@ -1,5 +1,5 @@
 const desarrollo = [
-  {
+  /*{
     id: 1,
 
     titulo: "Aura Estetica - Sistema de turnos",
@@ -23,7 +23,7 @@ const desarrollo = [
     ],
 
     github: "https://github.com/prisrodriguezz/turnos-app.git"
-  },
+  },*/
 
   {
     id: 2,

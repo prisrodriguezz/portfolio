@@ -31,7 +31,7 @@
     line-height:1.5;
     color:var(--text-secondary);
     text-align:justify;
-    margin-bottom:20px;
+    margin-bottom:15px;
 }
 
 .areas-interes h2{
@@ -54,39 +54,40 @@
 }
 
 .columnas{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:50px;
+    display:flex;
+    flex-direction: row;
+    gap:24px;
 }
 
 .columnas article{
     display:flex;
     flex-direction:column;
-    gap:18px;
+    gap:15px;
 }
 
 .columnas h3{
     display:flex;
     align-items:center;
     gap:12px;
-    font-size:22px;
+    font-size:20px;
     font-weight:600;
     color:var(--text-primary);
 }
 
 .columnas h3 svg{
     color:var(--accent);
-    font-size:22px;
+    font-size:20px;
     flex-shrink:0;
 }
 
 .columnas p{
-    font-size:17px;
-    line-height:1.5;
+    font-size:16px;
+    line-height:1.6;
     color:var(--text-secondary);
     text-align:justify;
     border-top:2px solid var(--border);
-    padding-top:22px;
+    padding-top:10px;
+    text-align: left;
 }
 
 .complementario{
