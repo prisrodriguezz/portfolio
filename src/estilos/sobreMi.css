@@ -135,8 +135,8 @@
 
 @media(max-width:768px){
     .columnas{
-        grid-template-columns:1fr;
-        gap:35px;
+        flex-direction: column;
+        gap: 35px;
     }
 }
 
