@@ -32,38 +32,6 @@
 }
 
 /* =========================
-   Header
-========================= */
-
-
-.editor-buttons span {
-  width: 12px;
-  height: 12px;
-
-  border-radius: 50%;
-}
-
-.red {
-  background: #ff5f57;
-}
-
-.yellow {
-  background: #febc2e;
-}
-
-.green {
-  background: #28c840;
-}
-
-.file-name {
-  font-size: 18px;
-
-  color: #d6d6d6;
-
-  font-weight: 500;
-}
-
-/* =========================
    Código
 ========================= */
 

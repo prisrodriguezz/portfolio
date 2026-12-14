@@ -18,9 +18,9 @@ function BarraLateral() {
                 <h2>Analista Programadora | QA Testing | .NET & React</h2>
 
                 <div className="redes">
-                    <a href="https://github.com/prisrodriguezz" target="_blank" rel="noreferrer"><FaGithub /></a>
-                    <a href="https://www.linkedin.com/in/priscila-rodriguez-dev" target="_blank" rel="noreferrer"><FaLinkedinIn /></a>
-                    <a href="mailto:rodriguezpris10@gmail.com" target="_blank" rel="noreferrer"><FaEnvelope /></a>
+                    <a href="https://github.com/prisrodriguezz" target="_blank" rel="noreferrer" aria-label="GitHub de Priscila Rodríguez"><FaGithub /></a>
+                    <a href="https://www.linkedin.com/in/priscila-rodriguez-dev" target="_blank" rel="noreferrer" aria-label="LinkedIn de Priscila Rodríguez"><FaLinkedinIn /></a>
+                    <a href="mailto:rodriguezpris10@gmail.com" target="_blank" rel="noreferrer" aria-label="Enviar correo a Priscila Rodríguez"><FaEnvelope /></a>
                 </div>
 
                 <button className="boton-cv" onClick={() => window.open("/cv-priscila-rodriguez.pdf", "_blank")}>Descargar CV</button>

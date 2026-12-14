@@ -14,7 +14,23 @@ function ProyectoCard({ proyecto }) {
       <article className="proyecto-card">
         {/* Imagen */}
 
-        <div className="proyecto-imagen" onClick={() => setModalAbierto(true)}>
+        <div
+          className="proyecto-imagen"
+          role="button"
+          tabIndex={0}
+          aria-label={
+            proyecto.imagenes
+              ? `Ver capturas de ${proyecto.titulo}`
+              : `Ver documento de ${proyecto.titulo}`
+          }
+          onClick={() => setModalAbierto(true)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setModalAbierto(true);
+            }
+          }}
+        >
           <img src={proyecto.imagenPortada} alt={proyecto.titulo} />
 
           <div className="overlay">

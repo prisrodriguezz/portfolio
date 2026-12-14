@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "../../estilos/proyectos.css";
 
 {
@@ -7,6 +7,17 @@ import "../../estilos/proyectos.css";
 
 function ProyectoModal({ proyecto, cerrar }) {
   const [imagenActual, setImagenActual] = useState(0);
+
+  useEffect(() => {
+    function manejarTecla(e) {
+      if (e.key === "Escape") {
+        cerrar();
+      }
+    }
+
+    window.addEventListener("keydown", manejarTecla);
+    return () => window.removeEventListener("keydown", manejarTecla);
+  }, [cerrar]);
 
   function siguienteImagen() {
     setImagenActual((actual) =>
@@ -22,8 +33,19 @@ function ProyectoModal({ proyecto, cerrar }) {
 
   return (
     <div className="modal-overlay" onClick={cerrar}>
-      <div className="modal" onClick={(e) => e.stopPropagation()}>
-        <button className="cerrar" onClick={cerrar}>
+      <div
+        className="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label={proyecto.titulo}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <button
+          type="button"
+          className="cerrar"
+          aria-label="Cerrar modal"
+          onClick={cerrar}
+        >
           ✕
         </button>
 

@@ -40,6 +40,7 @@ function App() {
             <Route path="/curriculum" element={<Curriculum />} />
             <Route path="/proyectos" element={<Proyectos />} />
             <Route path="/contacto" element={<Contacto />} />
+            <Route path="*" element={<Inicio />} />
           </Routes>
         </main>
       </div>

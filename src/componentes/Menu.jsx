@@ -46,6 +46,7 @@ function Menu() {
             key={opcion.path}
             to={opcion.path}
             title={opcion.titulo}
+            aria-label={opcion.titulo}
             className={({ isActive }) => (isActive ? "activo" : "")}
             end={opcion.path === "/"}
           >

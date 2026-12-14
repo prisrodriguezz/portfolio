@@ -94,25 +94,6 @@
     margin-top: 45px;
 }
 
-.complementario h2{
-    position: relative;
-    font-size: 30px;
-    font-weight: 700;
-    color: var(--text-primary);
-    margin-bottom: 40px;
-}
-
-.complementario h2::after{
-    content:"";
-    position:absolute;
-    left:0;
-    bottom:-12px;
-    width:60px;
-    height:3px;
-    border-radius:999px;
-    background:var(--accent);
-}
-
 .complementario p{
     font-size:17px;
     line-height:1.5;
@@ -145,8 +126,7 @@
         font-size:32px;
     }
 
-    .areas-interes h2,
-    .complementario h2{
+    .areas-interes h2{
         font-size:24px;
     }
 

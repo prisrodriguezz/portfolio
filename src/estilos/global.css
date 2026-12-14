@@ -98,6 +98,50 @@ body {
 }
 
 /* =========================
+   Editor compartido
+========================= */
+
+.editor-header {
+    height: 48px;
+    background: #2b2d31;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.editor-buttons {
+    position: absolute;
+    left: 18px;
+    display: flex;
+    gap: 8px;
+}
+
+.editor-buttons span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ff5f57;
+}
+
+.yellow {
+    background: #febc2e;
+}
+
+.green {
+    background: #28c840;
+}
+
+.file-name {
+    color: #d6d6d6;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* =========================
    RESPONSIVE
 ========================= */
 

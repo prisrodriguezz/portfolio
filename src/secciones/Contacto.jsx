@@ -1,9 +1,10 @@
+import { useState } from "react";
 import "../estilos/contacto.css";
 import AnimatedSection from "../componentes/AnimatedSection";
 
 import { useForm, ValidationError } from "@formspree/react";
 
-function Contacto() {
+function FormularioContacto({ onReset }) {
   const [state, handleSubmit] = useForm("xkjwwwor");
 
   if (state.succeeded) {
@@ -45,7 +46,7 @@ function Contacto() {
               <span>{"}"}</span>
             </div>
 
-            <button onClick={() => window.location.reload()}>
+            <button type="button" onClick={onReset}>
               ▶ volver(contacto);
             </button>
           </div>
@@ -152,6 +153,17 @@ function Contacto() {
         </form>
       </div>
     </AnimatedSection>
+  );
+}
+
+function Contacto() {
+  const [formKey, setFormKey] = useState(0);
+
+  return (
+    <FormularioContacto
+      key={formKey}
+      onReset={() => setFormKey((prev) => prev + 1)}
+    />
   );
 }
 

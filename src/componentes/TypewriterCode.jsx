@@ -1,13 +1,18 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import codigoInicio from "../datos/codigoInicio";
+
+// Precalculamos el índice de inicio de cada token y la longitud total una sola vez
+const { tokensConInicio, longitudTotal } = codigoInicio.reduce(
+  (acc, token) => {
+    acc.tokensConInicio.push({ ...token, inicio: acc.longitudTotal });
+    acc.longitudTotal += token.text.length;
+    return acc;
+  },
+  { tokensConInicio: [], longitudTotal: 0 }
+);
 
 function TypewriterCode() {
   const [caracteres, setCaracteres] = useState(0);
-
-  // Calculamos una sola vez la longitud total
-  const longitudTotal = useMemo(() => {
-    return codigoInicio.reduce((acc, token) => acc + token.text.length, 0);
-  }, []);
 
   useEffect(() => {
     const intervalo = setInterval(() => {
@@ -22,20 +27,15 @@ function TypewriterCode() {
     }, 18);
 
     return () => clearInterval(intervalo);
-  }, [longitudTotal]);
+  }, []);
 
   return (
     <pre className="codigo">
 
-      {codigoInicio.map((token, index) => {
-
-        const inicio = codigoInicio
-          .slice(0, index)
-          .reduce((acc, item) => acc + item.text.length, 0);
-
+      {tokensConInicio.map((token, index) => {
         const visibles = Math.max(
           0,
-          Math.min(caracteres - inicio, token.text.length)
+          Math.min(caracteres - token.inicio, token.text.length)
         );
 
         return (

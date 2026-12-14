@@ -9,13 +9,6 @@
   gap: 25px;
 }
 
-.contacto-texto {
-  max-width: 750px;
-  text-align: center;
-  color: var(--text-secondary);
-  line-height: 1.8;
-}
-
 /* =========================
    Editor
 ========================= */
@@ -34,57 +27,7 @@
   box-shadow: var(--shadow);
 }
 
-/* =========================
-   Header
-========================= */
-
-.editor-header {
-  height: 48px;
-
-  background: #2b2d31;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  position: relative;
-}
-
-.editor-buttons {
-  position: absolute;
-
-  left: 18px;
-
-  display: flex;
-  gap: 8px;
-}
-
-.editor-buttons span {
-  width: 12px;
-  height: 12px;
-
-  border-radius: 50%;
-}
-
-.red {
-  background: #ff5f57;
-}
-
-.yellow {
-  background: #febc2e;
-}
-
-.green {
-  background: #28c840;
-}
-
-.file-name {
-  color: #d6d6d6;
-  font-size: 17px;
-  font-weight: 500;
-}
-
-span{
+.contacto-form span {
   font-size: 1.05rem;
 }
 
@@ -114,13 +57,13 @@ span{
 
 /* const */
 
-.keyword {
+.contacto-form .keyword {
   color: var(--accent);
 }
 
 /* contacto */
 
-.variable {
+.contacto-form .variable {
   color: var(--text-primary);
 }
 
@@ -248,13 +191,13 @@ span{
 
 /* Propiedades */
 
-.propiedad {
+.contacto-form .propiedad {
   color: #ce9178;
 }
 
 /* Texto */
 
-.string {
+.contacto-form .string {
   color: #6a9955;
 }
 

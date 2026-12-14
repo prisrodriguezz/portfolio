@@ -26,7 +26,7 @@
 .tabs-proyectos {
   display: flex;
   gap: 40px;
-  border-bottom: 1px solid var(--bg-secundario);
+  border-bottom: 1px solid var(--bg-secondary);
 }
 
 .tabs-proyectos button {
@@ -36,7 +36,7 @@
   cursor: pointer;
   font-size: 19px;
   font-weight: 600;
-  color: var(--texto-secundario);
+  color: var(--text-secondary);
   position: relative;
   transition: 0.5s;
 }
@@ -46,7 +46,7 @@
 }
 
 .tabs-proyectos button.activo {
-  color: var(--texto-principal);
+  color: var(--text-primary);
 }
 
 .tabs-proyectos button.activo::after {
@@ -334,11 +334,6 @@
 @media(max-width:768px){
     .proyecto-card{
         grid-template-columns:1fr;
-    }
-
-    .galeria{
-        grid-template-columns:40px 1fr 40px;
-        gap:10px;
     }
 }
 
